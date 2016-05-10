@@ -18,7 +18,6 @@ This bits should have a standard java build (Gradle or Maven)
 The core components consisting of the general platform independent bits for building language infrastructure.
 
  * org.eclipse.xtext
- * org.eclipse.xtext.builder.standalone
  * org.eclipse.xtext.generator
  * org.eclipse.xtext.ide
  * org.eclipse.xtext.util
@@ -41,6 +40,7 @@ This bits should have a standard java build (Gradle or Maven)
  * org.eclipse.xtext.purexbase
  * org.eclipse.xtext.xbase
  * org.eclipse.xtext.xbase.ide
+ * org.eclipse.xtext.builder.standalone (to be deprecated)
 
 This bits should have a standard java build (Gradle or Maven)
 
