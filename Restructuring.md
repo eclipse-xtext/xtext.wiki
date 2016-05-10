@@ -1,4 +1,4 @@
-We want to split the big Xtext repository into multiple smaller ones. The following is a propose list of individual repositories and their contents.
+We want to split the big Xtext repository into multiple smaller ones. The following is the proposed list of individual repositories and their contents.
 
 ## xbase-lib
 The runtime libraries for xbase languages
