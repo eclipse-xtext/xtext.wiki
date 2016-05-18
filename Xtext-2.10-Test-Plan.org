@@ -1,6 +1,6 @@
 | Configuration | Build System | Layout | OS |
-| ------------- | ------------ | ------ | -- |
-| Default | None | Plain | Win  |
+|---------------+--------------+--------+----|
+| Default | None | Plain | Win |
 | Default | None | Plain | Mac |
 | Default | None | Maven/Gradle | Win |
 | Default | None | Maven/Gradle | Mac |
