@@ -1,7 +1,8 @@
+Please use the fresh latest version of Eclipse Neon for testing.
 
 * Wizards
 
-General steps to test:
+General steps:
     - Create a project using the wizard
     - Build the project
     - Play with editors
