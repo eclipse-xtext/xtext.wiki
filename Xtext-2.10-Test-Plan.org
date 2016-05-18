@@ -135,7 +135,7 @@ Enable all facets.
 | Xtend Class, Interface, Enum, Annotation | Win | | | |
 | Xtend Class, Interface, Enum, Annotation | Mac | | | |
 * 7 Languages
-Check that there are not changes after regeneration.
+Check that there are no changes after regeneration.
 | OS | Owner | Verified | Comment |
 |----+-------+----------+---------|
 | Win | | | |
