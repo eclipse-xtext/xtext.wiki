@@ -1,4 +1,4 @@
-Please use the fresh latest version of Eclipse Neon for testing.
+Please use [[https://www.eclipse.org/downloads/packages/release/Neon][the fresh latest version of Eclipse Neon]] for testing.
 
 * Wizards
 
