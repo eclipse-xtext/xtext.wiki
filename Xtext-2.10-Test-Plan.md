@@ -1,17 +1,17 @@
-Configuration | Build System | Layout | OS
-------------- | ------------ | ------ | --
-Default | None | Plain | Win 
-Default | None | Plain | Mac
-Default | None | Maven/Gradle | Win
-Default | None | Maven/Gradle | Mac
-Default | Gradle | Plain | Win 
-Default | Gradle | Plain | Mac
-Default | Gradle | Maven/Gradle | Win
-Default | Gradle | Maven/Gradle | Mac
-Default | Maven | Plain | Win 
-Default | Maven | Plain | Mac
-Default | Maven | Maven/Gradle | Win
-Default | Maven | Maven/Gradle | Mac
+| Configuration | Build System | Layout | OS |
+| ------------- | ------------ | ------ | -- |
+| Default | None | Plain | Win  |
+| Default | None | Plain | Mac |
+| Default | None | Maven/Gradle | Win |
+| Default | None | Maven/Gradle | Mac |
+| Default | Gradle | Plain | Win  |
+| Default | Gradle | Plain | Mac |
+| Default | Gradle | Maven/Gradle | Win |
+| Default | Gradle | Maven/Gradle | Mac |
+| Default | Maven | Plain | Win  |
+| Default | Maven | Plain | Mac |
+| Default | Maven | Maven/Gradle | Win |
+| Default | Maven | Maven/Gradle | Mac |
 
 - Wizards
     - Steps to test:
