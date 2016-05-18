@@ -1,3 +1,4 @@
+
 * Wizards
 
 General steps to test:
@@ -114,17 +115,24 @@ Enable all facets.
 |--------+----+-------+----------+---------|
 | Xtext Project from existing Ecore models | Win | | | |
 | Xtext Project from existing Ecore models | Mac | | | |
+| Xbase Tutorial | Win | | | |
+| Xbase Tutorial | Mac | | | |
 | Xtext Domain-Model Example | Win | | | |
 | Xtext Domain-Model Example | Mac | | | |
-| Simple Arithmetics Example | Win | | | |
-| Simple Arithmetics Example | Mac | | | |
+| Xtext Home Automation Example | Win | | | |
+| Xtext Home Automation Example | Mac | | | |
+| Xtext Simple Arithmetics Example | Win | | | |
+| Xtext Simple Arithmetics Example | Mac | | | |
+| Xtext State-Machine Example | Win | | | |
+| Xtext State-Machine Example | Mac | | | |
 | Xtend Active Annotation Example | Win | | | |
 | Xtend Active Annotation Example | Mac | | | |
+| Xtend Introductory Example | Win | | | |
+| Xtend Introductory Example | Mac | | | |
+| Xtend Solutions for Euler | Win | | | |
+| Xtend Solutions for Euler | Mac | | | |
 | Xtend Class, Interface, Enum, Annotation | Win | | | |
 | Xtend Class, Interface, Enum, Annotation | Mac | | | |
-| Xtend Class Introductory Example | Win | | | |
-| Xtend Class Introductory Example | Mac | | | |
-
 * 7 Languages
 Check that there are not changes after regeneration.
 | Owner | Verified | Comment |
