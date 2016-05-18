@@ -35,7 +35,7 @@
     - Check MANIFEST.MF, build.properties, plugin.xml for errors and warnings
     - Test navigation to the attached javadoc for libraries: xbase.lib, xtend.lib
 - 7 Languages
-    - After regeneration there are not any changes
-- Verify resolved tests with v2.10 as the whiteboard
+    - Check that there are not changes after regeneration 
+- Verify resolved bugs with v2.10 as the whiteboard
     - Don't verify your issues
     - Move to VERIFIED state after testing
