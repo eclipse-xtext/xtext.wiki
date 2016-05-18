@@ -1,4 +1,4 @@
-Please use [[https://www.eclipse.org/downloads/packages/release/Neon][the fresh latest version of Eclipse Neon]] with [[http://download.eclipse.org/modeling/tmf/xtext/updates/composite/latest/][the nightly Xtext/Xtext build]] for testing.
+Please use [[https://www.eclipse.org/downloads/packages/release/Neon][the fresh latest version of Eclipse Neon]] with [[http://download.eclipse.org/modeling/tmf/xtext/updates/composite/latest/][the nightly Xtext/Xtend build]] for testing.
 
 * Wizards
 
