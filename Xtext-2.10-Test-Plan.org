@@ -13,6 +13,7 @@
 | Default | Maven | Maven/Gradle | Win |
 | Default | Maven | Maven/Gradle | Mac |
 
+
 - Wizards
     - Steps to test:
         - Create a project using the wizard
