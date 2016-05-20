@@ -139,4 +139,4 @@ Check that there are no changes after regeneration.
 | OS | Owner | Verified | Comment |
 |----+-------+----------+---------|
 | Win | | | |
-| Mac | akosyakov | | |
+| Mac | akosyakov | x | |
