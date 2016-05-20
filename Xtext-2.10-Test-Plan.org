@@ -115,9 +115,9 @@ Enable all facets.
 | Wizard | OS | Owner | Verified | Comment |
 |--------+----+-------+----------+---------|
 | Xtext Project from existing Ecore models | Win | | | |
-| Xtext Project from existing Ecore models | Mac | akosyakov | | [[https://bugs.eclipse.org/bugs/show_bug.cgi?id=494176][494176]] |
+| Xtext Project from existing Ecore models | Mac | akosyakov | x | [[https://bugs.eclipse.org/bugs/show_bug.cgi?id=494176][494176]] |
 | Xbase Tutorial | Win | | | |
-| Xbase Tutorial | Mac | | | |
+| Xbase Tutorial | Mac | akosyakov | | |
 | Xtext Domain-Model Example | Win | | | |
 | Xtext Domain-Model Example | Mac | | | |
 | Xtext Home Automation Example | Win | | | |
