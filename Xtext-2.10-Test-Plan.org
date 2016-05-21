@@ -133,7 +133,7 @@ Enable all facets.
 | Xtend Solutions for Euler | Win | | | |
 | Xtend Solutions for Euler | Mac | cdietrich | x | |
 | Xtend Class, Interface, Enum, Annotation | Win | | | |
-| Xtend Class, Interface, Enum, Annotation | Mac | | | |
+| Xtend Class, Interface, Enum, Annotation | Mac | cdietrich | x | |
 * 7 Languages
 Check that there are no changes after regeneration.
 | OS | Owner | Verified | Comment |
