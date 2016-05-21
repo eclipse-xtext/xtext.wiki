@@ -129,7 +129,7 @@ Enable all facets.
 | Xtend Active Annotation Example | Win | | | |
 | Xtend Active Annotation Example | Mac | | | |
 | Xtend Introductory Example | Win | | | |
-| Xtend Introductory Example | Mac | | | |
+| Xtend Introductory Example | Mac | cdietrich| | |
 | Xtend Solutions for Euler | Win | | | |
 | Xtend Solutions for Euler | Mac | cdietrich| | |
 | Xtend Class, Interface, Enum, Annotation | Win | | | |
