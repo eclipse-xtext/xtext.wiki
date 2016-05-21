@@ -131,7 +131,7 @@ Enable all facets.
 | Xtend Introductory Example | Win | | | |
 | Xtend Introductory Example | Mac | | | |
 | Xtend Solutions for Euler | Win | | | |
-| Xtend Solutions for Euler | Mac | | | |
+| Xtend Solutions for Euler | Mac | cdietrich| | |
 | Xtend Class, Interface, Enum, Annotation | Win | | | |
 | Xtend Class, Interface, Enum, Annotation | Mac | | | |
 * 7 Languages
