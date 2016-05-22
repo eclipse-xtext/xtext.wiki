@@ -116,7 +116,7 @@ Enable all facets.
 |--------+----+-------+----------+---------|
 | Xtext Project from existing Ecore models | Win | | | |
 | Xtext Project from existing Ecore models | Mac | akosyakov | x | [[https://bugs.eclipse.org/bugs/show_bug.cgi?id=494176][494176]] |
-| Xbase Tutorial | Win | | | |
+| Xbase Tutorial | Win | cdietrich | x | |
 | Xbase Tutorial | Mac | akosyakov | x | |
 | Xtext Domain-Model Example | Win | | | |
 | Xtext Domain-Model Example | Mac | akosyakov | | |
