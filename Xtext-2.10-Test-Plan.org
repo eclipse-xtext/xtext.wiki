@@ -130,9 +130,9 @@ Enable all facets.
 | Xtend Active Annotation Example | Mac | cdietrich | x | |
 | Xtend Introductory Example | Win | cdietrich | x | |
 | Xtend Introductory Example | Mac | cdietrich | x | |
-| Xtend Solutions for Euler | Win | | | |
+| Xtend Solutions for Euler | Win | cdietrich  | x | |
 | Xtend Solutions for Euler | Mac | cdietrich | x | |
-| Xtend Class, Interface, Enum, Annotation | Win | | | |
+| Xtend Class, Interface, Enum, Annotation | Win | cdietrich | x | |
 | Xtend Class, Interface, Enum, Annotation | Mac | cdietrich | x | |
 * 7 Languages
 Check that there are no changes after regeneration.
