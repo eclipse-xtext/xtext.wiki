@@ -108,7 +108,7 @@ Enable all facets.
 | Maven | Plain | Win | | | |
 | Maven | Plain | Mac | akosyakov | x | |
 | Maven | Maven/Gradle | Win | | | |
-| Maven | Maven/Gradle | Mac | akosyakov | | |
+| Maven | Maven/Gradle | Mac | akosyakov | x | |
 
 ** Other Wizards
 
