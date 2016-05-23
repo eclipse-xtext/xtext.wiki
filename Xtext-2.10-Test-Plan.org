@@ -123,7 +123,7 @@ Enable all facets.
 | Xtext Home Automation Example | Win | | | |
 | Xtext Home Automation Example | Mac | cdietrich | x | |
 | Xtext Simple Arithmetics Example | Win | | | |
-| Xtext Simple Arithmetics Example | Mac | akosyakov | | |
+| Xtext Simple Arithmetics Example | Mac | akosyakov | | [[https://github.com/eclipse/xtext/pull/1049][PR 1049]] |
 | Xtext State-Machine Example | Win | | | |
 | Xtext State-Machine Example | Mac | kthoms | x | |
 | Xtend Active Annotation Example | Win | cdietrich | x | |
