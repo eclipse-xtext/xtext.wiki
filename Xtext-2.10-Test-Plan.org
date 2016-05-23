@@ -119,11 +119,11 @@ Enable all facets.
 | Xbase Tutorial | Win | cdietrich | x | |
 | Xbase Tutorial | Mac | akosyakov | x | |
 | Xtext Domain-Model Example | Win | | | |
-| Xtext Domain-Model Example | Mac | akosyakov | | |
+| Xtext Domain-Model Example | Mac | akosyakov | x | |
 | Xtext Home Automation Example | Win | | | |
 | Xtext Home Automation Example | Mac | cdietrich | x | |
 | Xtext Simple Arithmetics Example | Win | | | |
-| Xtext Simple Arithmetics Example | Mac | | | |
+| Xtext Simple Arithmetics Example | Mac | akosyakov | | |
 | Xtext State-Machine Example | Win | | | |
 | Xtext State-Machine Example | Mac | kthoms | x | |
 | Xtend Active Annotation Example | Win | cdietrich | x | |
