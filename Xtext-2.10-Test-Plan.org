@@ -98,7 +98,7 @@ Enable all facets.
 | Build System | Layout | OS | Owner | Verified | Comment |
 |--------------+--------+----+-------+----------+---------|
 | None | Plain | Win | | | |
-| None | Plain | Mac | | | |
+| None | Plain | Mac | akosyakov | | |
 | None | Maven/Gradle | Win | | | |
 | None | Maven/Gradle | Mac | | | |
 | Gradle | Plain | Win | | | |
