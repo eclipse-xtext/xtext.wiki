@@ -125,7 +125,7 @@ Enable all facets.
 | Xtext Simple Arithmetics Example | Win | | | |
 | Xtext Simple Arithmetics Example | Mac | | | |
 | Xtext State-Machine Example | Win | | | |
-| Xtext State-Machine Example | Mac | | | |
+| Xtext State-Machine Example | Mac | kthoms | x | |
 | Xtend Active Annotation Example | Win | cdietrich | x | |
 | Xtend Active Annotation Example | Mac | cdietrich | x | |
 | Xtend Introductory Example | Win | cdietrich | x | |
