@@ -24,7 +24,7 @@ Use default settings.
 | None | Plain | Win | cdietrich | x | |
 | None | Plain | Mac | akosyakov | x | |
 | None | Maven/Gradle | Win | | | |
-| None | Maven/Gradle | Mac | | | |
+| None | Maven/Gradle | Mac | kthoms | x | Build System None with Maven/Gradle cannot be created by intention; [[https://bugs.eclipse.org/bugs/show_bug.cgi?id=494257][494257]] |
 | Gradle | Plain | Win | | | |
 | Gradle | Plain | Mac | | | |
 | Gradle | Maven/Gradle | Win | | | |
