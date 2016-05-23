@@ -121,7 +121,7 @@ Enable all facets.
 | Xtext Domain-Model Example | Win | | | |
 | Xtext Domain-Model Example | Mac | akosyakov | | |
 | Xtext Home Automation Example | Win | | | |
-| Xtext Home Automation Example | Mac | | | |
+| Xtext Home Automation Example | Mac | cdietrich | x | |
 | Xtext Simple Arithmetics Example | Win | | | |
 | Xtext Simple Arithmetics Example | Mac | | | |
 | Xtext State-Machine Example | Win | | | |
