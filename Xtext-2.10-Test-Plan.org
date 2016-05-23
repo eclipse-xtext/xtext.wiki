@@ -102,9 +102,9 @@ Enable all facets.
 | None | Maven/Gradle | Win | | | |
 | None | Maven/Gradle | Mac | akosyakov | x | |
 | Gradle | Plain | Win | | | |
-| Gradle | Plain | Mac | akosyakov | | |
+| Gradle | Plain | Mac | akosyakov | x | |
 | Gradle | Maven/Gradle | Win | | | |
-| Gradle | Maven/Gradle | Mac | | | |
+| Gradle | Maven/Gradle | Mac | akosyakov | | |
 | Maven | Plain | Win | | | |
 | Maven | Plain | Mac | | | |
 | Maven | Maven/Gradle | Win | | | |
