@@ -21,7 +21,7 @@ Use default settings.
 
 | Build System | Layout | OS | Owner | Verified | Comment |
 |--------------+--------+----+-------+----------+---------|
-| None | Plain | Win | cdietrich | x | |
+| None | Plain | Win | cdietrich | | Creates Cp1252 as encoding [[https://bugs.eclipse.org/bugs/show_bug.cgi?id=494362][494362]] |
 | None | Plain | Mac | akosyakov | x | |
 | None | Maven/Gradle | Win | | | |
 | None | Maven/Gradle | Mac | kthoms | x | Build System None with Maven/Gradle cannot be created by intention; [[https://bugs.eclipse.org/bugs/show_bug.cgi?id=494257][494257]] |
@@ -29,7 +29,7 @@ Use default settings.
 | Gradle | Plain | Mac | | | |
 | Gradle | Maven/Gradle | Win | | | |
 | Gradle | Maven/Gradle | Mac | | | |
-| Maven | Plain | Win | | | |
+| Maven | Plain | Win | cdietrich | | Creates Cp1252 as encoding [[https://bugs.eclipse.org/bugs/show_bug.cgi?id=494362][494362]]|
 | Maven | Plain | Mac | | | |
 | Maven | Maven/Gradle | Win | | | |
 | Maven | Maven/Gradle | Mac | | | |
