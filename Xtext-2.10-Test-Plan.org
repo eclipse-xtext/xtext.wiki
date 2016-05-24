@@ -41,7 +41,7 @@ Enable Feature And Update Site facets in addition to default.
 | Build System | Layout | OS | Owner | Verified | Comment |
 |--------------+--------+----+-------+----------+---------|
 | None | Plain | Win | | | |
-| None | Plain | Mac | | | |
+| None | Plain | Mac | kthoms | x | Build System None with Maven/Gradle cannot be created by intention |
 | None | Maven/Gradle | Win | | | |
 | None | Maven/Gradle | Mac | kthoms | x | Build System None with Maven/Gradle cannot be created by intention |
 | Gradle | Plain | Win | | | |
