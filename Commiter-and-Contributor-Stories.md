@@ -26,7 +26,7 @@ This page explains common tasks related to working with Xtext's source code.
 
 ## Consume the Latest Artifacts
 There are two ways / sources: 
- * All maven artifacts are published every 24 hours to the public Sonatype snapshot repository and can be consumed from there
- * The [Jenkins](http://services.typefox.io/open-source/jenkins/) archives the created repositories. So you can find the repository of your choice at: 
+* All maven artifacts are published every 24 hours to the public Sonatype snapshot repository and can be consumed from there
+* The [Jenkins](http://services.typefox.io/open-source/jenkins/) archives the created repositories. So you can find the repository of your choice at: 
 
     http://services.typefox.io/open-source/jenkins/job/<git-repo-name>/job/<git-branch>/(lastSuccessfulBuild|<build-number>)/artifact/build/(maven|p2)-repository/
