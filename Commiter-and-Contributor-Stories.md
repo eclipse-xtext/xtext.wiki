@@ -1,5 +1,3 @@
-# Committer and Contributor Stories
-
 This page explains common tasks related to working with Xtext's source code.
 
 ## Set up your Eclipse Workspace using OOMPH
@@ -21,3 +19,12 @@ This page explains common tasks related to working with Xtext's source code.
 3. Implement your change
 4. Run the Maven/Gradle build locally to see if everything compiles and all tests pass
 5. create a pull request
+
+## Create a Release Locally
+1. run the maven / gradle build locally
+2. find the artifacts at "build/maven-repository" or "build/p2-repository" in a folder relative to the repository root
+
+## Consume the Latest Artifacts
+There are two ways / sources: 
+a) All maven artifacts are published every 24 hours to the public Sonatype snapshot repository and can be consumed from there
+b) The [Jenkins](http://services.typefox.io/open-source/jenkins/) archives the created repositories. So you can find the repository of your choice at: http://services.typefox.io/open-source/jenkins/job/<git-repo-name>/job/<git-branch>/(lastSuccessfulBuild|<build-number>)/artifact/build/(maven|p2)-repository/
