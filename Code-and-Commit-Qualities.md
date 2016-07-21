@@ -7,11 +7,12 @@ This page lists criteria commits and pull requests should fulfill.
 4. Commits must be reviewable by a human. Do not re-format code that's otherwise not changed. Make sure commits don't become too large.
 5. Avoid putting generated source code and hand-written source code in the same commit, except for small changes. 
 6. Changes must have unit tests
+7. Good changes are the ones that do not cause, or even minimize future effort, e.g. bugfixes and follow-up feature requests. 
 
 ## Source Code
 1. Readable and understandable source code is good source code.
 2. Keep the source code well-formatted, preferably with the Eclipse formatter.
-
+3. Put high-level comments in the code to explain your intention, solved use cases, design decisions, rejected solutions, etc. Do *not* duplicate what is obvious from the code itself. People will read code + documentation, therefore documentation does not need to be self-contained. 
 
 ## API
 1. We must not break binary backwards compatibility of runtime artifacts. That are the artifacts an Xtext DSL user has installed. This does *not* include `xtext.generator` and test utilities.
