@@ -10,7 +10,7 @@ This page lists criteria commits and pull requests should fulfill.
 
 ## Source Code
 1. Readable and understandable source code is good source code.
-2. Keep the source code well-formatted, preferable with the Eclipse formatter.
+2. Keep the source code well-formatted, preferably with the Eclipse formatter.
 
 
 ## API
