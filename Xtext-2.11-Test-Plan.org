@@ -46,6 +46,7 @@ Enable facets related to Web.
 | Build System | Layout | OS | Owner | Verified | Comment |
 |--------------+--------+----+-------+----------+---------|
 | None | Plain | Win | | | |
+| Maven | Plain | Linux | @cdietrich | - | https://github.com/eclipse/xtext-xtend/issues/116 |
 
 *** All Configuration
 
