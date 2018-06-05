@@ -1,2 +1,0 @@
-# Xtext Developer Guide
-
