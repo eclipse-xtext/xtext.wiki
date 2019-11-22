@@ -10,7 +10,6 @@ Some steps to consider when refactoring compiled Xtend code to Java again (see #
 1. Remove `super()` calls in constructors
 1. Look for unnecessary `final` modifiers, esp. in parameters
 1. Remove references to active annotations. The resulting code should not import anything unnecessary from `org.eclipse.xtext.xbase.lib`.
-1. `hashCode`: Use `java.util.Objects#hash()`
 1. Replace Guava `Objects#equal()` by Java `Objects#equals()`
 1. Look out for double parantheses `((`. Sometimes expressions are unnnecessarily enclosed by parentheses.
 1. Remove unnecessary `this.` qualifiers
@@ -19,3 +18,4 @@ Some steps to consider when refactoring compiled Xtend code to Java again (see #
 1. Use method references where appropriate
 1. When nested classes are used, access to them e.g. in casts are unnecessarily qualified by the enclosing type name.
 1. Resolve usage of `Exceptions#sneakyThrow()`
+1. Check that no inline comment gets lost
